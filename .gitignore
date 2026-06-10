@@ -1,0 +1,31 @@
+# Local .terraform directories (contains plugins and modules)
+**/.terraform/*
+
+# .tfstate files contain secrets and should never be committed
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all variable files as they may contain sensitive data
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they may contain local customizations
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include override files you do want to track if necessary
+# !example_override.tf
+
+# Include micro-directories inside the .terraform directory if you use them
+!**/.terraform/plugins
+!**/.terraform/plugins/**
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
