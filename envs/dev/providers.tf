@@ -1,10 +1,12 @@
 
 provider "aws" {
-    region = var.aws_region
+  region = var.deployment_aws_region
 
-    default_tags {
-      tags = merge(
-        
-      )
+  default_tags {
+    tags = {
+      environment = var.environment
+      project     = var.project_name
+      managed_by  = "terraform"
     }
+  }
 }

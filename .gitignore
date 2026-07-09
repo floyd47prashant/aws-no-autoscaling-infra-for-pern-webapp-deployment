@@ -9,10 +9,6 @@
 crash.log
 crash.*.log
 
-# Exclude all variable files as they may contain sensitive data
-*.tfvars
-*.tfvars.json
-
 # Ignore override files as they may contain local customizations
 override.tf
 override.tf.json
